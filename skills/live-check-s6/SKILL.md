@@ -5,4 +5,4 @@ description: A scratch skill for the agent-management-skills re-import check. It
 
 # live-check-s6
 
-First commit.
+Second commit: one line changed.
